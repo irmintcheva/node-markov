@@ -1,0 +1,16 @@
+{
+  "name": "node-markov",
+  "version": "1.0.0",
+  "description": "Markov chain text generator",
+  "main": "markov.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
+
